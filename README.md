@@ -10,6 +10,11 @@ This project predicts whether a bank client will subscribe to a **term deposit**
 
 The dataset contains **41,188 records** with **20 features** collected from direct marketing phone campaigns.
 
+
+## 🚀 Live Demo
+🔗 **[Click here to open the app](https://portuguese-bank-prediction-8gkjsptztbk374dntaszth.streamlit.app/)**
+
+
 ---
 
 ## 🎯 Problem Statement
@@ -73,11 +78,6 @@ Data Loading → EDA → Preprocessing → Feature Engineering
 
 ---
 
-## 🚀 Live Demo
-🔗 **[Click here to open the app](https://rakesh30-05-portuguese-bank-prediction.streamlit.app)**
-
----
-
 ## 📸 App Features
 - ✅ Single client prediction with all input fields
 - ✅ Batch prediction via CSV file upload
@@ -132,13 +132,5 @@ streamlit run app.py
 
 ## 👨‍💻 Author
 **D N Rakesh**
-- 🔗 [LinkedIn](https://www.linkedin.com/in/your-linkedin)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/dnrakesh8008/)
 - 🐙 [GitHub](https://github.com/rakesh30-05)
-
----
-
-## ⭐ If you found this project helpful, please give it a star!
-
-Steps to add README:
-
-Open Notepad
